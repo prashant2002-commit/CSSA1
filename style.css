@@ -1,0 +1,41 @@
+h1{
+    color: red;
+}
+
+h2{
+    color: rgb(6, 236, 6);
+    font-style: italic;
+}
+
+span{
+    font-weight: bold;
+    background-color: yellow;
+}
+
+.underline{
+    text-decoration: underline;
+    font-style: italic;
+}
+
+ul li{
+    letter-spacing: 5px;
+    color: brown;
+}
+
+h3{
+    color: brown;
+    font-weight: 300;
+}
+.para{
+    font-size: xx-small;
+    color: brown;
+}
+.apple{
+    color: brown;
+    font-style: italic;
+}
+a{
+    text-decoration: none;
+    background-color: yellow;
+    color: brown;
+}
